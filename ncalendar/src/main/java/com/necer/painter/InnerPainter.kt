@@ -327,8 +327,7 @@ class InnerPainter(private val mContext: Context, val iCalendar: ICalendar) : Ca
     fun setPointList(list: List<String?>) {
         mPointList.clear()
         for (i in list.indices) {
-            var localDate: LocalDate? = null
-            localDate = try {
+            val localDate: LocalDate = try {
                 LocalDate.parse(list[i],mDateFormatter)
             } catch (e: Exception) {
                 throw RuntimeException("setPointList的参数需要 yyyy-MM-dd 格式的日期")
@@ -340,8 +339,7 @@ class InnerPainter(private val mContext: Context, val iCalendar: ICalendar) : Ca
 
     fun addPointList(list: List<String?>) {
         for (i in list.indices) {
-            var localDate: LocalDate? = null
-            localDate = try {
+            val localDate: LocalDate = try {
                 LocalDate.parse(list[i],mDateFormatter)
             } catch (e: Exception) {
                 throw RuntimeException("setPointList的参数需要 yyyy-MM-dd 格式的日期")

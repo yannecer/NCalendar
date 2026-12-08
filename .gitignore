@@ -1,10 +1,23 @@
 *.iml
 .gradle
 /local.properties
-/.idea/workspace.xml
-/.idea/libraries
+.idea/
 .DS_Store
 /build
 /captures
 .externalNativeBuild
+.cxx
 
+# 构建产物：不再提交 apk / dex / mapping
+*.apk
+*.aab
+*.ap_
+*.dex
+/app/release
+/app/doc/app/
+/app/build
+
+# 日志与本地配置
+*.log
+*.hprof
+local.properties
